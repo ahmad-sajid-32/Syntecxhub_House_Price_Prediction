@@ -1,0 +1,12 @@
+{
+    "selected_model_name": "ridge",
+    "selected_display_name": "Ridge Regression",
+    "selected_stage": "tuned_search",
+    "rmse": 1321549.8668293147,
+    "r2_score_value": 0.6544722962799078,
+    "train_row_count": 436,
+    "test_row_count": 109,
+    "raw_feature_count": 12,
+    "engineered_feature_count": 17,
+    "transformed_feature_count": 18
+}

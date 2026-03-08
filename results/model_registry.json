@@ -1,0 +1,164 @@
+{
+    "linear_regression": {
+        "name": "linear_regression",
+        "display_name": "Linear Regression",
+        "estimator_class": "LinearRegression",
+        "param_distributions": {},
+        "requires_scaling": false,
+        "supports_coefficients": true,
+        "supports_native_feature_importance": false,
+        "enabled_for_tuning": false
+    },
+    "ridge": {
+        "name": "ridge",
+        "display_name": "Ridge Regression",
+        "estimator_class": "Ridge",
+        "param_distributions": {
+            "model__alpha": [
+                0.01,
+                0.1,
+                1.0,
+                10.0,
+                100.0,
+                1000.0
+            ],
+            "model__solver": [
+                "auto",
+                "svd",
+                "cholesky",
+                "lsqr",
+                "sag"
+            ],
+            "model__tol": [
+                0.0001,
+                0.001,
+                0.01
+            ]
+        },
+        "requires_scaling": true,
+        "supports_coefficients": true,
+        "supports_native_feature_importance": false,
+        "enabled_for_tuning": true
+    },
+    "lasso": {
+        "name": "lasso",
+        "display_name": "Lasso Regression",
+        "estimator_class": "Lasso",
+        "param_distributions": {
+            "model__alpha": [
+                0.01,
+                0.05,
+                0.1,
+                0.5,
+                1.0,
+                5.0,
+                10.0,
+                50.0
+            ],
+            "model__max_iter": [
+                20000,
+                50000,
+                100000
+            ],
+            "model__tol": [
+                0.001,
+                0.01
+            ],
+            "model__selection": [
+                "cyclic"
+            ]
+        },
+        "requires_scaling": true,
+        "supports_coefficients": true,
+        "supports_native_feature_importance": false,
+        "enabled_for_tuning": true
+    },
+    "random_forest": {
+        "name": "random_forest",
+        "display_name": "Random Forest Regressor",
+        "estimator_class": "RandomForestRegressor",
+        "param_distributions": {
+            "model__n_estimators": [
+                100,
+                200,
+                300,
+                500
+            ],
+            "model__max_depth": [
+                null,
+                5,
+                10,
+                20,
+                30
+            ],
+            "model__min_samples_split": [
+                2,
+                5,
+                10
+            ],
+            "model__min_samples_leaf": [
+                1,
+                2,
+                4
+            ],
+            "model__max_features": [
+                1.0,
+                "sqrt",
+                0.75,
+                0.5
+            ],
+            "model__bootstrap": [
+                true
+            ]
+        },
+        "requires_scaling": false,
+        "supports_coefficients": false,
+        "supports_native_feature_importance": true,
+        "enabled_for_tuning": true
+    },
+    "gradient_boosting": {
+        "name": "gradient_boosting",
+        "display_name": "Gradient Boosting Regressor",
+        "estimator_class": "GradientBoostingRegressor",
+        "param_distributions": {
+            "model__loss": [
+                "squared_error",
+                "huber"
+            ],
+            "model__n_estimators": [
+                100,
+                200,
+                300
+            ],
+            "model__learning_rate": [
+                0.01,
+                0.05,
+                0.1
+            ],
+            "model__max_depth": [
+                2,
+                3,
+                4
+            ],
+            "model__min_samples_split": [
+                2,
+                5,
+                10
+            ],
+            "model__min_samples_leaf": [
+                1,
+                2,
+                4
+            ],
+            "model__subsample": [
+                0.7,
+                0.85,
+                1.0
+            ]
+        },
+        "requires_scaling": false,
+        "supports_coefficients": false,
+        "supports_native_feature_importance": true,
+        "enabled_for_tuning": true
+    }
+}

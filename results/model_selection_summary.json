@@ -1,0 +1,13 @@
+{
+    "selected_candidate_id": "ridge__tuned_search",
+    "selected_model_name": "ridge",
+    "selected_display_name": "Ridge Regression",
+    "selected_stage": "tuned_search",
+    "selected_cv_rmse": 1015174.7176085354,
+    "selected_cv_r2": 0.6516836778762836,
+    "best_params": {
+        "model__tol": 0.001,
+        "model__solver": "lsqr",
+        "model__alpha": 10.0
+    }
+}

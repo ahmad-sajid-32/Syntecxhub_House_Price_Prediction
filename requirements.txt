@@ -1,0 +1,15 @@
+# requirements.txt
+# Runtime dependencies for the Syntecxhub House Price Prediction project.
+#
+# This project uses:
+# - numpy: numerical operations
+# - pandas: dataset loading, tabular processing, artifact generation
+# - scikit-learn: preprocessing, feature engineering pipeline integration,
+#   model benchmarking, randomized search, evaluation, and explainability
+#
+# No extra explainability package is required in the current codebase because
+# permutation importance is implemented through scikit-learn.
+
+numpy==2.4.2
+pandas==3.0.1
+scikit-learn==1.8.0

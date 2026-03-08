@@ -1,0 +1,73 @@
+{
+    "row_count": 545,
+    "column_names": [
+        "price",
+        "area",
+        "bedrooms",
+        "bathrooms",
+        "stories",
+        "mainroad",
+        "guestroom",
+        "basement",
+        "hotwaterheating",
+        "airconditioning",
+        "parking",
+        "prefarea",
+        "furnishingstatus"
+    ],
+    "missing_value_counts": {
+        "price": 0,
+        "area": 0,
+        "bedrooms": 0,
+        "bathrooms": 0,
+        "stories": 0,
+        "mainroad": 0,
+        "guestroom": 0,
+        "basement": 0,
+        "hotwaterheating": 0,
+        "airconditioning": 0,
+        "parking": 0,
+        "prefarea": 0,
+        "furnishingstatus": 0
+    },
+    "duplicate_row_count": 0,
+    "invalid_numeric_counts": {
+        "price_non_positive": 0,
+        "area_non_positive": 0,
+        "bedrooms_negative": 0,
+        "bathrooms_negative": 0,
+        "stories_negative": 0,
+        "parking_negative": 0
+    },
+    "binary_value_summary": {
+        "mainroad": [
+            0,
+            1
+        ],
+        "guestroom": [
+            0,
+            1
+        ],
+        "basement": [
+            0,
+            1
+        ],
+        "hotwaterheating": [
+            0,
+            1
+        ],
+        "airconditioning": [
+            0,
+            1
+        ],
+        "prefarea": [
+            0,
+            1
+        ]
+    },
+    "furnishing_values": [
+        "furnished",
+        "semi-furnished",
+        "unfurnished"
+    ]
+}

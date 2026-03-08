@@ -1,0 +1,51 @@
+{
+    "train_summary": {
+        "input_row_count": 436,
+        "input_column_count": 12,
+        "output_row_count": 436,
+        "output_column_count": 17,
+        "engineered_columns": [
+            "total_rooms_proxy",
+            "area_per_bedroom",
+            "bathrooms_per_bedroom",
+            "parking_per_bedroom",
+            "amenity_count"
+        ],
+        "amenity_columns_used": [
+            "mainroad",
+            "guestroom",
+            "basement",
+            "hotwaterheating",
+            "airconditioning",
+            "prefarea"
+        ]
+    },
+    "test_summary": {
+        "input_row_count": 109,
+        "input_column_count": 12,
+        "output_row_count": 109,
+        "output_column_count": 17,
+        "engineered_columns": [
+            "total_rooms_proxy",
+            "area_per_bedroom",
+            "bathrooms_per_bedroom",
+            "parking_per_bedroom",
+            "amenity_count"
+        ],
+        "amenity_columns_used": [
+            "mainroad",
+            "guestroom",
+            "basement",
+            "hotwaterheating",
+            "airconditioning",
+            "prefarea"
+        ]
+    },
+    "engineered_numeric_feature_columns": [
+        "total_rooms_proxy",
+        "area_per_bedroom",
+        "bathrooms_per_bedroom",
+        "parking_per_bedroom",
+        "amenity_count"
+    ]
+}

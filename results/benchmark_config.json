@@ -1,0 +1,10 @@
+{
+    "cv_folds": 5,
+    "tuning_cv_folds": 5,
+    "randomized_search_iterations": 15,
+    "scoring": {
+        "rmse": "neg_root_mean_squared_error",
+        "r2": "r2"
+    },
+    "primary_refit_metric": "rmse"
+}

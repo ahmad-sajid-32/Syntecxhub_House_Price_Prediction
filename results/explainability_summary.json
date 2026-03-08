@@ -1,0 +1,43 @@
+{
+    "selected_model_name": "ridge",
+    "selected_display_name": "Ridge Regression",
+    "selected_stage": "tuned_search",
+    "estimator_class_name": "Ridge",
+    "evaluated_row_count": 109,
+    "raw_engineered_feature_count": 17,
+    "transformed_feature_count": 18,
+    "permutation_scoring": "neg_root_mean_squared_error",
+    "permutation_repeats": 20,
+    "baseline_estimator_score": -1321549.8668293147,
+    "supports_coefficients": true,
+    "supports_native_feature_importance": false,
+    "top_permutation_feature": "area",
+    "top_permutation_importance_mean": 259043.141288439,
+    "holdout_feature_engineering_summary": {
+        "test_summary": {
+            "input_row_count": 109,
+            "input_column_count": 12,
+            "output_row_count": 109,
+            "output_column_count": 17,
+            "engineered_columns": [
+                "total_rooms_proxy",
+                "area_per_bedroom",
+                "bathrooms_per_bedroom",
+                "parking_per_bedroom",
+                "amenity_count"
+            ],
+            "amenity_columns_used": [
+                "mainroad",
+                "guestroom",
+                "basement",
+                "hotwaterheating",
+                "airconditioning",
+                "prefarea"
+            ]
+        }
+    },
+    "optional_artifact_paths": {
+        "coefficients": "results\\explainability_coefficients.csv",
+        "native_feature_importance": null
+    }
+}
